@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#E6EDF1</color>
+    <color name="mist">#C1D2DA</color>
+    <color name="widget_ink">#14283C</color>
+    <color name="icon_background">#C1D2DA</color>
+</resources>
